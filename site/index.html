@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vyoma: your Android phone and Linux PC, working as one</title>
+<meta name="description" content="Vyoma connects your Android phone and your Linux PC, like Apple's Continuity: copy and paste between them, send files, take calls and texts on the PC, and control the PC from your phone. Free, no account.">
+<link rel="canonical" href="https://prajwaljb.github.io/VyomaConnect/">
+<meta name="theme-color" content="#2a5d9a">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Prajwal JB">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vyoma">
+<meta property="og:title" content="Vyoma: your Android phone and Linux PC, working as one">
+<meta property="og:description" content="Copy on your phone, paste on your PC. Send photos in a tap. Answer calls and texts at your desk. Like Apple's Continuity, for Android and Linux. Free, with no account.">
+<meta property="og:url" content="https://prajwaljb.github.io/VyomaConnect/">
+<meta property="og:image" content="https://prajwaljb.github.io/VyomaConnect/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Vyoma: your phone and your PC, working as one">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vyoma: your Android phone and Linux PC, working as one">
+<meta name="twitter:description" content="Like Apple's Continuity, for Android and Linux. Free, with no account.">
+<meta name="twitter:image" content="https://prajwaljb.github.io/VyomaConnect/og.jpg">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.className = "js";</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Vyoma",
+  "alternateName": "VyomaConnect",
+  "description": "Links your Android phone and Linux PC: files both ways, one clipboard, calls, texts and notifications on the PC, the PC's screen on the phone, touchpad, presenter, webcam and game controller. Pair with one scan, no account, no cloud.",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android 12+, Linux (KDE Plasma, GNOME)",
+  "softwareVersion": "@VERSION@",
+  "url": "https://prajwaljb.github.io/VyomaConnect/",
+  "downloadUrl": "https://github.com/Prajwaljb/VyomaConnect/releases/latest",
+  "installUrl": "https://github.com/Prajwaljb/VyomaConnect/releases/latest",
+  "image": "https://prajwaljb.github.io/VyomaConnect/img/icon-512.png",
+  "screenshot": [
+    "https://prajwaljb.github.io/VyomaConnect/img/phone-home.webp",
+    "https://prajwaljb.github.io/VyomaConnect/img/desktop-phone.webp"
+  ],
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Prajwal JB", "url": "https://github.com/Prajwaljb" },
+  "codeRepository": "https://github.com/Prajwaljb/VyomaConnect"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is Vyoma?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Two apps, one for your Android phone and one for your Linux PC, that make them work together: copy and paste between them, send files, answer calls and texts on the PC, use the phone as a remote, webcam or game controller. Think Apple's Continuity or Microsoft's Phone Link, for Android and Linux." } },
+    { "@type": "Question", "name": "Is Vyoma free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. It's free, with no account, no ads and no tracking." } },
+    { "@type": "Question", "name": "Does Vyoma work with KDE Connect or GSConnect?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. The phone app pairs with either and covers the essentials: files, clipboard, notifications, media, commands, touchpad and presenter. Vyoma's own PC app unlocks the rest, and takes over from KDE Connect with your pairings intact." } },
+    { "@type": "Question", "name": "Do I need root, Shizuku or USB debugging?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Everything works over Wi-Fi without them. Only reading the clipboard while Vyoma is closed needs a one-time grant from your PC over a USB cable, after which USB debugging can go off again." } },
+    { "@type": "Question", "name": "Can I take calls and answer texts on the PC?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes, with Vyoma's PC app. Calls pop up with Answer and Decline. To talk through the PC's speakers and microphone it needs Bluetooth, which carries only the call's sound. Opening Messages asks for your fingerprint on the phone, and it locks again with the PC; until then, text notifications there say only who wrote. Texts are sent through your phone and never saved on the PC." } },
+    { "@type": "Question", "name": "Which PCs and phones does Vyoma run on?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Android 12 or newer, and Linux with KDE Plasma or GNOME on x86_64 or ARM64. Other Linux desktops have early support, and Mac and Windows versions are in beta." } },
+    { "@type": "Question", "name": "Does anything go through the cloud?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Phone and PC talk directly and encrypted, on your network or over a cable. The only thing that goes online is the PC app's daily check for a new version on GitHub, which you can turn off." } }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#features">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="nav-fx" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feImage id="nav-map" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<header class="nav over-hero" id="nav">
+  <a class="brand" href="#top" aria-label="Vyoma, back to the top"><img src="favicon.svg" alt="" width="34" height="34">Vyoma</a>
+  <ul class="nav-links">
+    <li><a href="#features">What it does</a></li>
+    <li><a href="#why">Why Vyoma</a></li>
+    <li><a href="#get">Get started</a></li>
+    <li><a href="#faq">Questions</a></li>
+  </ul>
+  <a class="gh" href="https://github.com/Prajwaljb/VyomaConnect" aria-label="Vyoma on GitHub" data-press>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.53 11.53 0 0 0 23.5 12.02C23.5 5.74 18.27.5 12 .5Z"/></svg>
+  </a>
+  <a class="pill prominent" href="#get" data-press>Download</a>
+</header>
+
+<section class="hero" id="top" aria-label="Vyoma">
+  <div class="scene" id="scene">
+    <svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#173f78"/>
+          <stop offset=".28" stop-color="#2b62a3"/>
+          <stop offset=".46" stop-color="#6593c1"/>
+          <stop offset=".56" stop-color="#b3c3d0"/>
+          <stop offset=".63" stop-color="#efcf9f"/>
+          <stop offset=".7" stop-color="#f3b273"/>
+        </linearGradient>
+        <radialGradient id="sunGlow" cx="930" cy="500" r="560" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#fff6e2" stop-opacity=".85"/>
+          <stop offset=".18" stop-color="#ffe9c4" stop-opacity=".45"/>
+          <stop offset=".5" stop-color="#ffd9a8" stop-opacity=".12"/>
+          <stop offset="1" stop-color="#ffd9a8" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="sunCore" cx="930" cy="500" r="62" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#fff"/>
+          <stop offset=".55" stop-color="#fffdf6"/>
+          <stop offset="1" stop-color="#fff4dc" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f1bd85"/><stop offset=".25" stop-color="#e7a062"/>
+        </linearGradient>
+        <linearGradient id="mid1" x1="0" y1="0" x2="0" y2="1">
+          <stop offset=".62" stop-color="#f7aa5c"/><stop offset=".9" stop-color="#e98638"/>
+        </linearGradient>
+        <linearGradient id="mid2" x1="0" y1="0" x2="0" y2="1">
+          <stop offset=".72" stop-color="#f49a46"/><stop offset="1" stop-color="#d9702c"/>
+        </linearGradient>
+        <linearGradient id="near" x1="0" y1="0" x2="0" y2="1">
+          <stop offset=".86" stop-color="#cf6a31"/><stop offset="1" stop-color="#8e3a2b"/>
+        </linearGradient>
+        <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+          <stop offset=".5" stop-color="#ffe3c0" stop-opacity="0"/><stop offset=".61" stop-color="#ffe3c0" stop-opacity=".5"/><stop offset=".72" stop-color="#ffe3c0" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="soft" x="-10%" y="-20%" width="120%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+        <filter id="softer" x="-10%" y="-30%" width="120%" height="160%"><feGaussianBlur stdDeviation="22"/></filter>
+      </defs>
+      <rect width="1600" height="1000" fill="url(#sky)"/>
+      <rect width="1600" height="1000" fill="url(#sunGlow)"/>
+      <circle cx="930" cy="500" r="62" fill="url(#sunCore)"/>
+
+      <path d="M0 640C180 612 340 604 520 620S820 642 980 618 1300 598 1600 630V1000H0Z" fill="url(#far)"/>
+      <rect width="1600" height="1000" fill="url(#haze)"/>
+
+      <path d="M0 706C240 654 420 652 620 676S960 696 1120 664 1440 644 1600 668V1000H0Z" fill="url(#mid1)"/>
+      <path d="M620 676C820 700 960 696 1120 664 1060 722 900 768 720 786 560 804 470 742 620 676Z" fill="#a9492c" opacity=".3" filter="url(#soft)"/>
+      <path d="M1120 664C1280 634 1440 646 1600 668V760C1460 740 1300 760 1150 800 1180 750 1170 700 1120 664Z" fill="#a9492c" opacity=".32" filter="url(#soft)"/>
+
+      <path d="M0 806C200 764 380 746 560 762S980 822 1200 798 1500 762 1600 772V1000H0Z" fill="url(#mid2)"/>
+      <path d="M0 826C160 806 300 812 460 846S700 944 770 1000H0Z" fill="#8a3329" opacity=".6" filter="url(#softer)"/>
+      <path d="M1200 798C1380 778 1500 762 1600 772V1000H960C1050 924 1110 842 1200 798Z" fill="#7a2a2a" opacity=".62" filter="url(#softer)"/>
+
+      <path d="M0 930C240 888 520 896 760 936S1300 948 1600 906V1000H0Z" fill="url(#near)"/>
+      <path d="M760 936C1000 976 1300 948 1600 906V1000H700C730 980 745 955 760 936Z" fill="#5e2026" opacity=".55" filter="url(#soft)"/>
+    </svg>
+    <p class="word" aria-hidden="true">Vyoma</p>
+  </div>
+
+  <div class="lens" id="lens" role="presentation"><div class="lens-view" id="lens-view"></div></div>
+  <p class="hint" id="hint" aria-hidden="true">Go on, drag the glass</p>
+
+  <div class="hero-copy">
+    <h1 class="tagline"><span class="sr">Vyoma: </span>Your phone and your PC, <span>working as one.</span></h1>
+    <p class="hero-sub">Copy on one, paste on the other. Send photos in a tap. Take calls and texts at your desk. Like Apple's Continuity, for Android and Linux.</p>
+    <div class="hero-cta">
+      <a class="pill glass-btn warm" href="#get" data-press>Get Vyoma</a>
+      <a class="pill glass-btn" href="#features" data-press>See what it does</a>
+    </div>
+    <ul class="facts">
+      <li>Android 12+</li><li>Linux with KDE Plasma or GNOME</li><li>Free, no account</li>
+    </ul>
+  </div>
+</section>
+
+<main class="canvas">
+
+<section class="section" id="features" aria-labelledby="features-title">
+  <span class="kicker rise">What it does</span>
+  <h2 class="rise" id="features-title">Stop emailing yourself photos.</h2>
+  <p class="lede rise">Vyoma links your Android phone to your Linux computer over your own Wi-Fi. Here's what that gets you.</p>
+
+  <div class="tiles">
+    <article class="tile blue rise"><svg class="icon"><use href="assets/icons.svg#folder"/></svg><h3>Photos and files, both ways</h3><p>Send them across in a tap, whole folders too. A big one picks up where it stopped.</p></article>
+    <article class="tile orange rise"><svg class="icon"><use href="assets/icons.svg#content_paste"/></svg><h3>Copy here, paste there</h3><p>Copy a link on your phone, paste it on your PC. And the other way round.</p></article>
+    <article class="tile red rise"><svg class="icon"><use href="assets/icons.svg#call"/></svg><h3>Take calls at your desk</h3><p>Phone ringing in the other room? Answer on the PC and talk through its speakers and mic.</p></article>
+    <article class="tile green rise"><svg class="icon"><use href="assets/icons.svg#chat"/></svg><h3>Text from your keyboard</h3><p>Read your texts and reply on the PC, from your own number.</p></article>
+    <article class="tile cyan rise"><svg class="icon"><use href="assets/icons.svg#screen_share"/></svg><h3>Your PC's screen, on your phone</h3><p>See it and use it from the couch, or grab a screenshot.</p></article>
+    <article class="tile teal rise"><svg class="icon"><use href="assets/icons.svg#touch_app"/></svg><h3>A mouse in your pocket</h3><p>Your phone as a touchpad and keyboard. Or point it at the screen to move the pointer.</p></article>
+    <article class="tile yellow rise"><svg class="icon"><use href="assets/icons.svg#co_present"/></svg><h3>Slides with a clicker</h3><p>Next slide with a tap or the volume keys, and a laser pointer you aim by hand.</p></article>
+    <article class="tile pink rise"><svg class="icon"><use href="assets/icons.svg#videocam"/></svg><h3>A better webcam</h3><p>Your phone's camera and mic, in any video call on the PC.</p></article>
+    <article class="tile mint rise"><svg class="icon"><use href="assets/icons.svg#sports_esports"/></svg><h3>A gamepad for PC games</h3><p>Xbox or PlayStation layout, with analog triggers and motion aiming.</p></article>
+    <article class="tile brown rise"><svg class="icon"><use href="assets/icons.svg#terminal"/></svg><h3>Locks when you walk away</h3><p>Your PC can lock itself when you leave with your phone. Run your own shortcuts with a tap.</p></article>
+        <article class="tile blue rise"><svg class="icon"><use href="assets/icons.svg#speed"/></svg><h3>Your PC at a glance</h3><p>Its battery, what it's playing, volume and brightness, from your phone.</p></article>
+    <article class="tile teal rise"><svg class="icon"><use href="assets/icons.svg#wifi"/></svg><h3>Connects by itself</h3><p>On Wi-Fi, a USB cable or Bluetooth. Whatever works, it uses.</p></article>
+  </div>
+  <p class="more rise"><a class="pill tinted" href="https://github.com/Prajwaljb/VyomaConnect/blob/main/docs/FEATURES.md" data-press>Everything Vyoma does <svg class="icon"><use href="assets/icons.svg#arrow_forward"/></svg></a></p>
+</section>
+
+<section class="section" aria-labelledby="show-title">
+  <span class="kicker rise">Phone and PC</span>
+  <h2 class="rise" id="show-title">Two apps that feel like one.</h2>
+  <p class="lede rise">Your phone becomes a remote for your PC. Your PC gets a window into your phone.</p>
+
+  <div class="show">
+    <div class="show-art rise">
+      <div class="phone"><img src="img/phone-home.webp" width="540" height="1162" loading="lazy" decoding="async" alt="Vyoma's Home screen on the phone: the PC's battery, CPU, memory and temperature, the music playing on the PC, its volume and display brightness"></div>
+    </div>
+    <div class="show-copy rise">
+      <span class="kicker" style="text-align:inherit">On the phone</span>
+      <h3>Your PC in your pocket</h3>
+      <p>See your PC's battery, the song it's playing, its volume and brightness. One tap sends files, shows its screen or locks it.</p>
+      <ul class="chips">
+        <li class="raised"><svg class="icon" style="color:var(--blue)"><use href="assets/icons.svg#folder"/></svg>Send files</li>
+        <li class="raised"><svg class="icon" style="color:var(--cyan)"><use href="assets/icons.svg#screen_share"/></svg>Screen</li>
+        <li class="raised"><svg class="icon" style="color:var(--teal)"><use href="assets/icons.svg#touch_app"/></svg>Touchpad</li>
+        <li class="raised"><svg class="icon" style="color:var(--red)"><use href="assets/icons.svg#lock"/></svg>Lock</li>
+        <li class="raised"><svg class="icon" style="color:var(--green)"><use href="assets/icons.svg#terminal"/></svg>Commands</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="show flip">
+    <div class="show-art rise">
+      <img class="shot-pc" src="img/desktop-phone.webp" width="1200" height="809" loading="lazy" decoding="async" alt="Vyoma's window on the PC: a connected phone's battery, connection and response time, with Send files, Phone files and Ring">
+    </div>
+    <div class="show-copy rise">
+      <span class="kicker" style="text-align:inherit">On the PC</span>
+      <h3>Your phone, without picking it up</h3>
+      <p>Its calls, texts and notifications pop up on your PC. Right-click any file, or use Share in KDE apps, to send it to your phone, and open your phone's files right in your file manager.</p>
+      <ul class="chips">
+        <li class="raised"><svg class="icon" style="color:var(--blue)"><use href="assets/icons.svg#download"/></svg>Send to</li>
+        <li class="raised"><svg class="icon" style="color:var(--teal)"><use href="assets/icons.svg#devices"/></svg>Phone files</li>
+        <li class="raised"><svg class="icon" style="color:var(--red)"><use href="assets/icons.svg#call"/></svg>Calls</li>
+        <li class="raised"><svg class="icon" style="color:var(--green)"><use href="assets/icons.svg#chat"/></svg>Texts</li>
+        <li class="raised"><svg class="icon" style="color:var(--orange)"><use href="assets/icons.svg#notifications"/></svg>Notifications</li>
+        <li class="raised"><svg class="icon" style="color:var(--teal)"><use href="assets/icons.svg#task_alt"/></svg>Per-phone permissions</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="why">
+  <span class="kicker rise">Why Vyoma</span>
+  <h2 class="rise">Set it up once. Then forget it's there.</h2>
+  <p class="lede rise">Scan one code and your phone and PC know each other for good. They reconnect by themselves, and nothing goes through anyone else's server.</p>
+
+  <div class="grid3">
+    <article class="glass pillar rise">
+      <span class="badge blue"><svg class="icon"><use href="assets/icons.svg#qr_code_scanner"/></svg></span>
+      <h3>One scan, and you're done</h3>
+      <p>Point your phone at the code on your PC's screen. That's the whole setup: no passwords, no codes to type. From then on they connect on their own.</p>
+    </article>
+    <article class="glass pillar rise">
+      <span class="badge green"><svg class="icon"><use href="assets/icons.svg#android"/></svg></span>
+      <h3>No tinkering</h3>
+      <p>No rooting, no developer settings, no extra apps. Install it on both, scan, and it works.</p>
+    </article>
+    <article class="glass pillar rise">
+      <span class="badge red"><svg class="icon"><use href="assets/icons.svg#fingerprint"/></svg></span>
+      <h3>Your fingerprint guards your PC</h3>
+      <p>Someone picks up your unlocked phone? They still can't get into your PC: unlocking it, its files and its screen ask for your fingerprint. Your texts on the PC do too.</p>
+    </article>
+    <article class="glass pillar rise">
+      <span class="badge teal"><svg class="icon"><use href="assets/icons.svg#shield"/></svg></span>
+      <h3>Straight from phone to PC</h3>
+      <p>They talk to each other directly and encrypted, on your own network. No cloud in between, nothing to sign up for.</p>
+    </article>
+    <article class="glass pillar rise">
+      <span class="badge orange"><svg class="icon"><use href="assets/icons.svg#palette"/></svg></span>
+      <h3>Beautiful on both</h3>
+      <p>Glassy, colourful and smooth, in your wallpaper's colours. Every tap answers with a little motion.</p>
+    </article>
+    <article class="glass pillar rise">
+      <span class="badge gray"><svg class="icon"><use href="assets/icons.svg#visibility_off"/></svg></span>
+      <h3>Free, with no catch</h3>
+      <p>No account, no ads, no tracking. What it handles goes only between your own devices.</p>
+    </article>
+  </div>
+</section>
+
+
+
+<section class="section" id="doctor" aria-labelledby="doctor-title">
+  <div class="doctor">
+    <div class="doctor-copy">
+      <span class="kicker rise">When something's wrong</span>
+      <h2 class="rise" id="doctor-title">It tells you why, and how to fix it.</h2>
+      <p class="lede rise">If the phone and the PC ever can't reach each other, Vyoma doesn't just spin. It checks, then says what's in the way in plain words, with the button that fixes it.</p>
+      <ul class="rise">
+        <li><svg class="icon"><use href="assets/icons.svg#check"/></svg><span><b>Not on Wi-Fi, a VPN, another network:</b> found on the phone, with the setting that sorts it.</span></li>
+        <li><svg class="icon"><use href="assets/icons.svg#check"/></svg><span><b>The PC's firewall:</b> Vyoma's window offers Open ports, one password and done.</span></li>
+        <li><svg class="icon"><use href="assets/icons.svg#check"/></svg><span><b>Wi-Fi that keeps devices apart:</b> plug in a USB cable and it just carries on.</span></li>
+      </ul>
+    </div>
+    <div class="glass away rise" aria-label="An example of what the phone shows when the PC is away">
+      <div class="away-head"><i class="dot"></i><strong>Laptop</strong><span>Away · seen 4 min. ago</span></div>
+      <div class="finding">
+        <span class="badge blue"><svg class="icon"><use href="assets/icons.svg#wifi"/></svg></span>
+        <div><b>Your phone and Laptop are on different networks</b><small>Put both on the same Wi-Fi. A PC plugged into the router counts as the same network.</small>
+          <span class="pill tinted">Wi-Fi settings</span></div>
+      </div>
+      <div class="finding">
+        <span class="badge orange"><svg class="icon"><use href="assets/icons.svg#lock"/></svg></span>
+        <div><b>A VPN on this phone may be hiding Laptop</b><small>Some VPNs block the local network. Turn it off for a moment, or allow local network access in its settings.</small></div>
+      </div>
+      <div class="finding">
+        <span class="badge gray"><svg class="icon"><use href="assets/icons.svg#usb"/></svg></span>
+        <div><b>Or use a USB cable</b><small>It works whatever the Wi-Fi does.</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="get" aria-labelledby="get-title">
+  <span class="kicker rise">Get started</span>
+  <h2 class="rise" id="get-title">Three steps, five minutes.</h2>
+  <p class="lede rise">Set up the PC first, then the phone, then scan.</p>
+
+  <div class="steps">
+    <article class="glass step rise">
+      <span class="step-n">1</span>
+      <div class="step-body">
+        <h3>Your PC</h3>
+        <p>Paste this into a terminal. In about a minute it downloads Vyoma, checks it's genuine and adds it to your app menu. Already use KDE Connect? Vyoma takes over and keeps your paired phones.</p>
+        <div class="seg" role="tablist" aria-label="Download tool" data-at="0" id="seg">
+          <span class="thumb" aria-hidden="true"></span>
+          <button role="tab" aria-selected="true" data-cmd="curl -fsSL https://github.com/Prajwaljb/VyomaConnect/releases/latest/download/install.sh | sh">curl</button>
+          <button role="tab" aria-selected="false" data-cmd="wget -qO- https://github.com/Prajwaljb/VyomaConnect/releases/latest/download/install.sh | sh">wget</button>
+        </div>
+        <div class="code">
+          <pre id="cmd"><span>$ </span><code>curl -fsSL https://github.com/Prajwaljb/VyomaConnect/releases/latest/download/install.sh | sh</code></pre>
+          <button class="copy" type="button" data-copy="#cmd code" aria-label="Copy the install command" data-press><svg class="icon"><use href="assets/icons.svg#content_copy"/></svg></button>
+        </div>
+        <p>For KDE Plasma and GNOME, on Arch, Debian, Ubuntu, Fedora and more. Updates take one click. On Arch, you can <a href="https://github.com/Prajwaljb/VyomaConnect#get-started">build the package</a> instead. Changed your mind? Run it with <code>sh -s -- --undo</code> to put KDE Connect back.</p>
+      </div>
+    </article>
+
+    <article class="glass step rise">
+      <span class="step-n">2</span>
+      <div class="step-body">
+        <h3>Your phone</h3>
+        <p>Get the app and open it. Android 12 or newer. To get every update by itself, add this repository to <a href="https://github.com/ImranR98/Obtainium">Obtainium</a>.</p>
+        <div class="row">
+          <a class="pill prominent" href="https://github.com/Prajwaljb/VyomaConnect/releases/latest" data-press><svg class="icon"><use href="assets/icons.svg#download"/></svg>Download for Android</a>
+          <a class="pill tinted" href="https://github.com/Prajwaljb/VyomaConnect/releases" data-press>All releases</a>
+        </div>
+        <details class="fp">
+          <summary><svg class="icon"><use href="assets/icons.svg#task_alt"/></svg>Signing certificate, for anyone who checks</summary>
+          <code>SHA-256 7F:EB:FF:09:7C:EF:AA:F1:2C:CF:3A:C6:ED:2E:C8:EA:A0:C0:9A:7A:0A:77:83:8B:B8:2E:E5:3E:00:04:84:B1</code>
+        </details>
+      </div>
+    </article>
+
+    <article class="glass step rise">
+      <span class="step-n">3</span>
+      <div class="step-body">
+        <h3>Scan the code</h3>
+        <p>Open Vyoma on both. Your PC shows a QR code: tap Scan code on the phone and point it at the screen. Done, with nothing to type or confirm.</p>
+        <div class="pair-art"><img src="img/desktop-setup.webp" width="1200" height="809" loading="lazy" decoding="async" alt="Vyoma's setup on the PC: a QR code to scan with the phone app"></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section" id="faq" aria-labelledby="faq-title">
+  <span class="kicker rise">Questions</span>
+  <h2 class="rise" id="faq-title">Good to know.</h2>
+  <p class="lede rise">Something else? <a href="https://github.com/Prajwaljb/VyomaConnect/issues">Ask on GitHub</a>.</p>
+  <div class="glass faq rise">
+    <details>
+      <summary>What is Vyoma?<svg class="icon chev"><use href="assets/icons.svg#arrow_forward"/></svg></summary>
+      <p>Two apps, one for your Android phone and one for your Linux PC, that make them work together: copy and paste between them, send files, answer calls and texts on the PC, use the phone as a remote, webcam or game controller. Think Apple's Continuity or Microsoft's Phone Link, for Android and Linux.</p>
+    </details>
+    <details>
+      <summary>Is Vyoma free?<svg class="icon chev"><use href="assets/icons.svg#arrow_forward"/></svg></summary>
+      <p>Yes. It's free, with no account, no ads and no tracking.</p>
+    </details>
+    <details>
+      <summary>Does it work with KDE Connect or GSConnect?<svg class="icon chev"><use href="assets/icons.svg#arrow_forward"/></svg></summary>
+      <p>Yes. The phone app pairs with either and covers the essentials: files, clipboard, notifications, media, commands, touchpad and presenter. Vyoma's own PC app unlocks the rest, and takes over from KDE Connect with your pairings intact. One command puts KDE Connect back.</p>
+    </details>
+    <details>
+      <summary>Do I need root, Shizuku or USB debugging?<svg class="icon chev"><use href="assets/icons.svg#arrow_forward"/></svg></summary>
+      <p>No. Everything works over Wi-Fi without them. Only reading the clipboard while Vyoma is closed needs a one-time grant from your PC over a USB cable, after which USB debugging can go off again. Controlling the phone from the PC uses Android's accessibility service, asked for only when you first use it.</p>
+    </details>
+    <details>
+      <summary>Can I take calls and answer texts on the PC?<svg class="icon chev"><use href="assets/icons.svg#arrow_forward"/></svg></summary>
+      <p>Yes, with Vyoma's PC app. Calls pop up with Answer and Decline. To talk through the PC's speakers and microphone it needs Bluetooth, which carries only the call's sound. Opening Messages asks for your fingerprint on the phone, and it locks again with the PC; until then, text notifications there say only who wrote. Texts are sent through your phone and never saved on the PC.</p>
+    </details>
+    <details>
+      <summary>Which PCs and phones does it run on?<svg class="icon chev"><use href="assets/icons.svg#arrow_forward"/></svg></summary>
+      <p>Android 12 or newer, and Linux with KDE Plasma or GNOME on x86_64 or ARM64. Other Linux desktops have early support, and Mac and Windows versions are in beta.</p>
+    </details>
+    <details>
+      <summary>Does anything go through the cloud?<svg class="icon chev"><use href="assets/icons.svg#arrow_forward"/></svg></summary>
+      <p>No. Phone and PC talk directly and encrypted, on your network or over a cable. The only thing that goes online is the PC app's daily check for a new version on GitHub, which you can turn off.</p>
+    </details>
+    <details>
+      <summary>What if they can't find each other?<svg class="icon chev"><use href="assets/icons.svg#arrow_forward"/></svg></summary>
+      <p>The phone says why in plain words, with the button that fixes it. A USB cable always works, and you can connect by IP address too, for Tailscale and other VPNs.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="glass end rise">
+    <img src="favicon.svg" alt="" width="72" height="72">
+    <h2>Your phone and your PC, working as one.</h2>
+    <p>Free, and set up in five minutes.</p>
+    <a class="pill prominent" href="#get" data-press>Get Vyoma</a>
+  </div>
+  <nav aria-label="More">
+    <a href="https://github.com/Prajwaljb/VyomaConnect/releases">Releases</a>
+    <a href="https://github.com/Prajwaljb/VyomaConnect/releases">Releases</a>
+    <a href="https://github.com/Prajwaljb/VyomaConnect/blob/main/docs/FEATURES.md">All features</a>
+    <a href="https://github.com/Prajwaljb/VyomaConnect/issues">Report an issue</a>
+    <a href="https://github.com/Prajwaljb/VyomaConnect/blob/main/LICENSE">Licence</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+  <small>Vyoma is free software under the GNU GPL v3 or later. It speaks the KDE Connect protocol and isn't affiliated with KDE. This page has no trackers and loads nothing from anywhere else.</small>
+</footer>
+
+<div class="bubble" id="bubble" role="status" aria-live="polite"><svg class="icon"><use href="assets/icons.svg#check"/></svg><span></span></div>
+
+<script src="assets/site.js" defer></script>
+</body>
+</html>

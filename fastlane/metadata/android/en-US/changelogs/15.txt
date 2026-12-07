@@ -1,0 +1,6 @@
+• Now playing: your phone's music on your Linux PC, with play, skip and seek
+• Your phone's notifications on the PC: reply, press their buttons, clear them
+• Calls on the PC: answer, decline or silence from a card on the screen
+• Set the walk-away rules (lock, pause, mute) from the PC
+• Ask for the phone's screen from the PC
+• A new window for Linux PCs, and a Plasma panel widget
