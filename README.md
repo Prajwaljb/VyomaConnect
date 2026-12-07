@@ -15,6 +15,6 @@ This repository holds Vyoma's releases and its website, https://prajwaljb.github
   ```
 
   (`wget -qO- ... | sh` where there's no curl). It takes over from KDE Connect and keeps its pairings;
-  run it again with `sh -s -- --undo` at the end to give KDE Connect back. On Arch: the AUR package `vyoma`.
+  run it again with `sh -s -- --undo` at the end to give KDE Connect back.
 
 Every download in a release comes with its SHA-256 sum.

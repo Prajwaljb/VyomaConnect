@@ -9,4 +9,4 @@ curl -fsSL https://github.com/Prajwaljb/VyomaConnect/releases/latest/download/in
 ```
 
 It takes over from KDE Connect and keeps its pairings. To give KDE Connect back, run it again with
-`sh -s -- --undo` in place of the final `sh`. On Arch Linux, there's also the AUR package `vyoma`.
+`sh -s -- --undo` in place of the final `sh`.
