@@ -1,0 +1,6 @@
+• Uses less battery while music plays: the phone no longer tells the PC the song's position every second
+• The glass catches the light as you tilt the phone (Settings, Gyro effects), and an optional Extra motion
+• Lock and unlock your PC from a widget or Quick Settings tile
+• A received file opens from its notification, or Show in folder
+• A new window for Windows PCs, the same as on Linux
+• Run commands: choose whether the PC says so when one runs
